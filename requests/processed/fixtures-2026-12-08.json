@@ -1,0 +1,88 @@
+﻿{
+    "kind":  "fixtures",
+    "id":  "fixtures-2026-12-08",
+    "windowStart":  "2026-12-08T00:21:47.4968324+00:00",
+    "subtitle":  "Matchday 6 - UK and Las Vegas kickoff times",
+    "fixtures":  [
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Viking",
+                         "AwayTeam":  "Feyenoord",
+                         "UK":  "Today, 5:45 PM",
+                         "LasVegas":  "Tomorrow, 9:45 AM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Villarreal",
+                         "AwayTeam":  "Sabah",
+                         "UK":  "Today, 5:45 PM",
+                         "LasVegas":  "Tomorrow, 9:45 AM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "AEK Athens",
+                         "AwayTeam":  "Galatasaray",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Aston Villa",
+                         "AwayTeam":  "Paris Saint-Germain",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Barcelona",
+                         "AwayTeam":  "Manchester City",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Bayern Munich",
+                         "AwayTeam":  "Slavia Praha",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Manchester United",
+                         "AwayTeam":  "Leipzig",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Napoli",
+                         "AwayTeam":  "Club Brugge",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     },
+                     {
+                         "Stage":  "LP",
+                         "HomeTeam":  "Roma",
+                         "AwayTeam":  "Sporting CP",
+                         "UK":  "Today, 8:00 PM",
+                         "LasVegas":  "Tomorrow, 12:00 PM"
+                     }
+                 ],
+    "sources":  [
+                    {
+                        "url":  "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures/",
+                        "supports":  [
+                                         "fixtures",
+                                         "kickoff times",
+                                         "league phase"
+                                     ]
+                    },
+                    {
+                        "url":  "https://www.uefa.com/uefachampionsleague/fixtures-results/",
+                        "supports":  [
+                                         "fixtures",
+                                         "kickoff times"
+                                     ]
+                    }
+                ]
+}

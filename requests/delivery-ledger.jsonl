@@ -102,3 +102,4 @@
 {"id":"2026-11-25|LP|Paris Saint-Germain|Roma|2-2","kind":"match","discordMessageId":"1575327113274327141","deliveredAt":"2026-11-26T01:47:32.2432780+00:00","requestFile":"auto-match-2049634.json"}
 {"id":"2026-11-25|LP|Shakhtar|Fenerbahce|0-1","kind":"match","discordMessageId":"1575327122426298479","deliveredAt":"2026-11-26T01:47:34.4691724+00:00","requestFile":"auto-match-2049640.json"}
 {"id":"2026-11-25|LP|Sporting CP|Manchester United|2-2","kind":"match","discordMessageId":"1575327137756479538","deliveredAt":"2026-11-26T01:47:38.2028380+00:00","requestFile":"auto-match-2049637.json"}
+{"id":"fixtures-2026-12-08","kind":"fixtures","discordMessageId":"1579654205134610553","deliveredAt":"2026-12-08T00:21:52.1033481+00:00","requestFile":"fixtures-2026-12-08.json"}
