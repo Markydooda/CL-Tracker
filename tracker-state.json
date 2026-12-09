@@ -1,9 +1,9 @@
 ﻿{
     "balancesGBP":  {
-                        "Jack":  5,
+                        "Jack":  0,
                         "Thomas":  20,
                         "Mark":  15,
-                        "Rory":  -40
+                        "Rory":  -35
                     },
     "sideBets":  {
                      "pots":  {
@@ -36,16 +36,16 @@
                                                                          }
                                            },
                      "goals":  {
-                                   "Jack":  88,
+                                   "Jack":  91,
                                    "Thomas":  98,
                                    "Mark":  92,
-                                   "Rory":  82
+                                   "Rory":  87
                                },
                      "goalsConceded":  {
-                                           "Jack":  81,
+                                           "Jack":  86,
                                            "Thomas":  91,
                                            "Mark":  89,
-                                           "Rory":  99
+                                           "Rory":  102
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -95,7 +95,7 @@
                          "Villarreal":  9,
                          "Feyenoord":  3,
                          "Bodo/Glimt":  7,
-                         "Slavia Praha":  1,
+                         "Slavia Praha":  4,
                          "Napoli":  4,
                          "Galatasaray":  10,
                          "Inter":  9,
@@ -134,11 +134,11 @@
                          "Leipzig":  8,
                          "Manchester United":  10,
                          "Sabah":  7,
-                         "Slavia Praha":  5,
+                         "Slavia Praha":  10,
                          "Lens":  5,
                          "Fenerbahce":  7,
                          "Roma":  12,
-                         "Bayern Munich":  13,
+                         "Bayern Munich":  16,
                          "Bodo/Glimt":  5
                      },
     "teamGoalsAgainst":  {
@@ -172,11 +172,11 @@
                              "Leipzig":  12,
                              "Manchester United":  10,
                              "Sabah":  18,
-                             "Slavia Praha":  10,
+                             "Slavia Praha":  13,
                              "Lens":  19,
                              "Fenerbahce":  11,
                              "Roma":  10,
-                             "Bayern Munich":  7,
+                             "Bayern Munich":  12,
                              "Bodo/Glimt":  9
                          },
     "last16Teams":  [
@@ -280,6 +280,7 @@
                           "2026-12-08|LP|Villarreal|Sabah|4-2",
                           "2026-12-08|LP|AEK Athens|Galatasaray|3-3",
                           "2026-12-08|LP|Aston Villa|Paris Saint-Germain|1-1",
-                          "2026-12-08|LP|Barcelona|Manchester City|2-1"
+                          "2026-12-08|LP|Barcelona|Manchester City|2-1",
+                          "2026-12-08|LP|Bayern Munich|Slavia Praha|3-5"
                       ]
 }
