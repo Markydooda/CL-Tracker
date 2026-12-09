@@ -36,27 +36,27 @@
                                                                          }
                                            },
                      "goals":  {
-                                   "Jack":  84,
+                                   "Jack":  87,
                                    "Thomas":  98,
-                                   "Mark":  86,
+                                   "Mark":  89,
                                    "Rory":  81
                                },
                      "goalsConceded":  {
-                                           "Jack":  76,
+                                           "Jack":  79,
                                            "Thomas":  91,
-                                           "Mark":  84,
+                                           "Mark":  87,
                                            "Rory":  98
                                        },
                      "redCards":  {
-                                      "Jack":  3,
+                                      "Jack":  5,
                                       "Thomas":  3,
-                                      "Mark":  5,
+                                      "Mark":  7,
                                       "Rory":  7
                                   },
                      "yellowCards":  {
-                                         "Jack":  88,
+                                         "Jack":  92,
                                          "Thomas":  77,
-                                         "Mark":  88,
+                                         "Mark":  94,
                                          "Rory":  90
                                      },
                      "last16":  {
@@ -67,7 +67,7 @@
                                 }
                  },
     "leaguePoints":  {
-                         "AEK Athens":  3,
+                         "AEK Athens":  4,
                          "Aston Villa":  9,
                          "Borussia Dortmund":  10,
                          "Real Betis":  12,
@@ -97,14 +97,14 @@
                          "Bodo/Glimt":  7,
                          "Slavia Praha":  1,
                          "Napoli":  4,
-                         "Galatasaray":  9,
+                         "Galatasaray":  10,
                          "Inter":  9,
                          "LASK":  6,
                          "Lille":  4,
                          "Porto":  6
                      },
     "teamGoalsFor":  {
-                         "AEK Athens":  5,
+                         "AEK Athens":  8,
                          "LASK":  10,
                          "Club Brugge":  11,
                          "Aston Villa":  12,
@@ -127,7 +127,7 @@
                          "Paris Saint-Germain":  22,
                          "Slovan Bratislava":  1,
                          "Sporting CP":  10,
-                         "Galatasaray":  9,
+                         "Galatasaray":  12,
                          "PSV":  4,
                          "Shakhtar":  4,
                          "Como":  20,
@@ -142,7 +142,7 @@
                          "Bodo/Glimt":  5
                      },
     "teamGoalsAgainst":  {
-                             "AEK Athens":  12,
+                             "AEK Athens":  15,
                              "LASK":  10,
                              "Club Brugge":  10,
                              "Aston Villa":  7,
@@ -165,7 +165,7 @@
                              "Paris Saint-Germain":  7,
                              "Slovan Bratislava":  19,
                              "Sporting CP":  6,
-                             "Galatasaray":  9,
+                             "Galatasaray":  12,
                              "PSV":  9,
                              "Shakhtar":  5,
                              "Como":  6,
@@ -277,6 +277,7 @@
                           "2026-11-25|LP|Shakhtar|Fenerbahce|0-1",
                           "2026-11-25|LP|Sporting CP|Manchester United|2-2",
                           "2026-12-08|LP|Viking|Feyenoord|3-2",
-                          "2026-12-08|LP|Villarreal|Sabah|4-2"
+                          "2026-12-08|LP|Villarreal|Sabah|4-2",
+                          "2026-12-08|LP|AEK Athens|Galatasaray|3-3"
                       ]
 }
