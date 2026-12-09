@@ -1,9 +1,9 @@
 ﻿{
     "balancesGBP":  {
                         "Jack":  10,
-                        "Thomas":  15,
+                        "Thomas":  20,
                         "Mark":  15,
-                        "Rory":  -40
+                        "Rory":  -45
                     },
     "sideBets":  {
                      "pots":  {
@@ -37,27 +37,27 @@
                                            },
                      "goals":  {
                                    "Jack":  84,
-                                   "Thomas":  95,
+                                   "Thomas":  98,
                                    "Mark":  84,
-                                   "Rory":  75
+                                   "Rory":  77
                                },
                      "goalsConceded":  {
                                            "Jack":  76,
-                                           "Thomas":  89,
+                                           "Thomas":  91,
                                            "Mark":  80,
-                                           "Rory":  93
+                                           "Rory":  96
                                        },
                      "redCards":  {
                                       "Jack":  3,
-                                      "Thomas":  2,
+                                      "Thomas":  3,
                                       "Mark":  4,
                                       "Rory":  6
                                   },
                      "yellowCards":  {
                                          "Jack":  88,
-                                         "Thomas":  76,
+                                         "Thomas":  77,
                                          "Mark":  87,
-                                         "Rory":  83
+                                         "Rory":  86
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -91,7 +91,7 @@
                          "Atletico de Madrid":  7,
                          "Club Brugge":  9,
                          "Leipzig":  6,
-                         "Viking":  4,
+                         "Viking":  7,
                          "Villarreal":  6,
                          "Feyenoord":  3,
                          "Bodo/Glimt":  7,
@@ -117,9 +117,9 @@
                          "Real Madrid":  18,
                          "Inter":  10,
                          "Barcelona":  18,
-                         "Feyenoord":  4,
+                         "Feyenoord":  6,
                          "Stuttgart":  7,
-                         "Viking":  9,
+                         "Viking":  12,
                          "Liverpool":  17,
                          "Atletico de Madrid":  6,
                          "Napoli":  8,
@@ -155,9 +155,9 @@
                              "Real Madrid":  8,
                              "Inter":  6,
                              "Barcelona":  7,
-                             "Feyenoord":  12,
+                             "Feyenoord":  15,
                              "Stuttgart":  6,
-                             "Viking":  12,
+                             "Viking":  14,
                              "Liverpool":  10,
                              "Atletico de Madrid":  5,
                              "Napoli":  13,
@@ -275,6 +275,7 @@
                           "2026-11-25|LP|Lille|Bayern Munich|2-1",
                           "2026-11-25|LP|Paris Saint-Germain|Roma|2-2",
                           "2026-11-25|LP|Shakhtar|Fenerbahce|0-1",
-                          "2026-11-25|LP|Sporting CP|Manchester United|2-2"
+                          "2026-11-25|LP|Sporting CP|Manchester United|2-2",
+                          "2026-12-08|LP|Viking|Feyenoord|3-2"
                       ]
 }
