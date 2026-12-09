@@ -37,15 +37,15 @@
                                            },
                      "goals":  {
                                    "Jack":  91,
-                                   "Thomas":  98,
+                                   "Thomas":  99,
                                    "Mark":  92,
-                                   "Rory":  87
+                                   "Rory":  88
                                },
                      "goalsConceded":  {
                                            "Jack":  86,
-                                           "Thomas":  91,
+                                           "Thomas":  92,
                                            "Mark":  89,
-                                           "Rory":  102
+                                           "Rory":  103
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -55,9 +55,9 @@
                                   },
                      "yellowCards":  {
                                          "Jack":  94,
-                                         "Thomas":  77,
+                                         "Thomas":  80,
                                          "Mark":  96,
-                                         "Rory":  92
+                                         "Rory":  94
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -82,7 +82,7 @@
                          "PSV":  4,
                          "Shakhtar":  4,
                          "Como":  12,
-                         "Manchester United":  7,
+                         "Manchester United":  8,
                          "Lens":  3,
                          "Fenerbahce":  8,
                          "Roma":  5,
@@ -90,7 +90,7 @@
                          "Sabah":  3,
                          "Atletico de Madrid":  7,
                          "Club Brugge":  9,
-                         "Leipzig":  6,
+                         "Leipzig":  7,
                          "Viking":  7,
                          "Villarreal":  9,
                          "Feyenoord":  3,
@@ -131,8 +131,8 @@
                          "PSV":  4,
                          "Shakhtar":  4,
                          "Como":  20,
-                         "Leipzig":  8,
-                         "Manchester United":  10,
+                         "Leipzig":  9,
+                         "Manchester United":  11,
                          "Sabah":  7,
                          "Slavia Praha":  10,
                          "Lens":  5,
@@ -169,8 +169,8 @@
                              "PSV":  9,
                              "Shakhtar":  5,
                              "Como":  6,
-                             "Leipzig":  12,
-                             "Manchester United":  10,
+                             "Leipzig":  13,
+                             "Manchester United":  11,
                              "Sabah":  18,
                              "Slavia Praha":  13,
                              "Lens":  19,
@@ -281,6 +281,7 @@
                           "2026-12-08|LP|AEK Athens|Galatasaray|3-3",
                           "2026-12-08|LP|Aston Villa|Paris Saint-Germain|1-1",
                           "2026-12-08|LP|Barcelona|Manchester City|2-1",
-                          "2026-12-08|LP|Bayern Munich|Slavia Praha|3-5"
+                          "2026-12-08|LP|Bayern Munich|Slavia Praha|3-5",
+                          "2026-12-08|LP|Manchester United|Leipzig|1-1"
                       ]
 }
