@@ -2,8 +2,8 @@
     "balancesGBP":  {
                         "Jack":  10,
                         "Thomas":  20,
-                        "Mark":  15,
-                        "Rory":  -45
+                        "Mark":  10,
+                        "Rory":  -40
                     },
     "sideBets":  {
                      "pots":  {
@@ -38,26 +38,26 @@
                      "goals":  {
                                    "Jack":  84,
                                    "Thomas":  98,
-                                   "Mark":  84,
-                                   "Rory":  77
+                                   "Mark":  86,
+                                   "Rory":  81
                                },
                      "goalsConceded":  {
                                            "Jack":  76,
                                            "Thomas":  91,
-                                           "Mark":  80,
-                                           "Rory":  96
+                                           "Mark":  84,
+                                           "Rory":  98
                                        },
                      "redCards":  {
                                       "Jack":  3,
                                       "Thomas":  3,
-                                      "Mark":  4,
-                                      "Rory":  6
+                                      "Mark":  5,
+                                      "Rory":  7
                                   },
                      "yellowCards":  {
                                          "Jack":  88,
                                          "Thomas":  77,
-                                         "Mark":  87,
-                                         "Rory":  86
+                                         "Mark":  88,
+                                         "Rory":  90
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -92,7 +92,7 @@
                          "Club Brugge":  9,
                          "Leipzig":  6,
                          "Viking":  7,
-                         "Villarreal":  6,
+                         "Villarreal":  9,
                          "Feyenoord":  3,
                          "Bodo/Glimt":  7,
                          "Slavia Praha":  1,
@@ -109,7 +109,7 @@
                          "Club Brugge":  11,
                          "Aston Villa":  12,
                          "Borussia Dortmund":  8,
-                         "Villarreal":  9,
+                         "Villarreal":  13,
                          "Lille":  6,
                          "Real Betis":  10,
                          "Porto":  7,
@@ -133,7 +133,7 @@
                          "Como":  20,
                          "Leipzig":  8,
                          "Manchester United":  10,
-                         "Sabah":  5,
+                         "Sabah":  7,
                          "Slavia Praha":  5,
                          "Lens":  5,
                          "Fenerbahce":  7,
@@ -147,7 +147,7 @@
                              "Club Brugge":  10,
                              "Aston Villa":  7,
                              "Borussia Dortmund":  6,
-                             "Villarreal":  14,
+                             "Villarreal":  16,
                              "Lille":  11,
                              "Real Betis":  6,
                              "Porto":  7,
@@ -171,7 +171,7 @@
                              "Como":  6,
                              "Leipzig":  12,
                              "Manchester United":  10,
-                             "Sabah":  14,
+                             "Sabah":  18,
                              "Slavia Praha":  10,
                              "Lens":  19,
                              "Fenerbahce":  11,
@@ -276,6 +276,7 @@
                           "2026-11-25|LP|Paris Saint-Germain|Roma|2-2",
                           "2026-11-25|LP|Shakhtar|Fenerbahce|0-1",
                           "2026-11-25|LP|Sporting CP|Manchester United|2-2",
-                          "2026-12-08|LP|Viking|Feyenoord|3-2"
+                          "2026-12-08|LP|Viking|Feyenoord|3-2",
+                          "2026-12-08|LP|Villarreal|Sabah|4-2"
                       ]
 }
