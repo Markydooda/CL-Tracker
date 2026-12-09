@@ -38,14 +38,14 @@
                      "goals":  {
                                    "Jack":  87,
                                    "Thomas":  98,
-                                   "Mark":  89,
-                                   "Rory":  81
+                                   "Mark":  90,
+                                   "Rory":  82
                                },
                      "goalsConceded":  {
                                            "Jack":  79,
                                            "Thomas":  91,
-                                           "Mark":  87,
-                                           "Rory":  98
+                                           "Mark":  88,
+                                           "Rory":  99
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -56,8 +56,8 @@
                      "yellowCards":  {
                                          "Jack":  92,
                                          "Thomas":  77,
-                                         "Mark":  94,
-                                         "Rory":  90
+                                         "Mark":  96,
+                                         "Rory":  92
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -68,7 +68,7 @@
                  },
     "leaguePoints":  {
                          "AEK Athens":  4,
-                         "Aston Villa":  9,
+                         "Aston Villa":  10,
                          "Borussia Dortmund":  10,
                          "Real Betis":  12,
                          "Manchester City":  10,
@@ -77,7 +77,7 @@
                          "Stuttgart":  7,
                          "Liverpool":  12,
                          "Arsenal":  11,
-                         "Paris Saint-Germain":  13,
+                         "Paris Saint-Germain":  14,
                          "Sporting CP":  10,
                          "PSV":  4,
                          "Shakhtar":  4,
@@ -107,7 +107,7 @@
                          "AEK Athens":  8,
                          "LASK":  10,
                          "Club Brugge":  11,
-                         "Aston Villa":  12,
+                         "Aston Villa":  13,
                          "Borussia Dortmund":  8,
                          "Villarreal":  13,
                          "Lille":  6,
@@ -124,7 +124,7 @@
                          "Atletico de Madrid":  6,
                          "Napoli":  8,
                          "Arsenal":  9,
-                         "Paris Saint-Germain":  22,
+                         "Paris Saint-Germain":  23,
                          "Slovan Bratislava":  1,
                          "Sporting CP":  10,
                          "Galatasaray":  12,
@@ -145,7 +145,7 @@
                              "AEK Athens":  15,
                              "LASK":  10,
                              "Club Brugge":  10,
-                             "Aston Villa":  7,
+                             "Aston Villa":  8,
                              "Borussia Dortmund":  6,
                              "Villarreal":  16,
                              "Lille":  11,
@@ -162,7 +162,7 @@
                              "Atletico de Madrid":  5,
                              "Napoli":  13,
                              "Arsenal":  4,
-                             "Paris Saint-Germain":  7,
+                             "Paris Saint-Germain":  8,
                              "Slovan Bratislava":  19,
                              "Sporting CP":  6,
                              "Galatasaray":  12,
@@ -278,6 +278,7 @@
                           "2026-11-25|LP|Sporting CP|Manchester United|2-2",
                           "2026-12-08|LP|Viking|Feyenoord|3-2",
                           "2026-12-08|LP|Villarreal|Sabah|4-2",
-                          "2026-12-08|LP|AEK Athens|Galatasaray|3-3"
+                          "2026-12-08|LP|AEK Athens|Galatasaray|3-3",
+                          "2026-12-08|LP|Aston Villa|Paris Saint-Germain|1-1"
                       ]
 }
