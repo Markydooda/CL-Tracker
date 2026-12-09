@@ -38,13 +38,13 @@
                      "goals":  {
                                    "Jack":  91,
                                    "Thomas":  99,
-                                   "Mark":  92,
+                                   "Mark":  95,
                                    "Rory":  88
                                },
                      "goalsConceded":  {
                                            "Jack":  86,
                                            "Thomas":  92,
-                                           "Mark":  89,
+                                           "Mark":  92,
                                            "Rory":  103
                                        },
                      "redCards":  {
@@ -56,7 +56,7 @@
                      "yellowCards":  {
                                          "Jack":  94,
                                          "Thomas":  80,
-                                         "Mark":  96,
+                                         "Mark":  102,
                                          "Rory":  94
                                      },
                      "last16":  {
@@ -96,7 +96,7 @@
                          "Feyenoord":  3,
                          "Bodo/Glimt":  7,
                          "Slavia Praha":  4,
-                         "Napoli":  4,
+                         "Napoli":  7,
                          "Galatasaray":  10,
                          "Inter":  9,
                          "LASK":  6,
@@ -106,7 +106,7 @@
     "teamGoalsFor":  {
                          "AEK Athens":  8,
                          "LASK":  10,
-                         "Club Brugge":  11,
+                         "Club Brugge":  12,
                          "Aston Villa":  13,
                          "Borussia Dortmund":  8,
                          "Villarreal":  13,
@@ -122,7 +122,7 @@
                          "Viking":  12,
                          "Liverpool":  17,
                          "Atletico de Madrid":  6,
-                         "Napoli":  8,
+                         "Napoli":  10,
                          "Arsenal":  9,
                          "Paris Saint-Germain":  23,
                          "Slovan Bratislava":  1,
@@ -144,7 +144,7 @@
     "teamGoalsAgainst":  {
                              "AEK Athens":  15,
                              "LASK":  10,
-                             "Club Brugge":  10,
+                             "Club Brugge":  12,
                              "Aston Villa":  8,
                              "Borussia Dortmund":  6,
                              "Villarreal":  16,
@@ -160,7 +160,7 @@
                              "Viking":  14,
                              "Liverpool":  10,
                              "Atletico de Madrid":  5,
-                             "Napoli":  13,
+                             "Napoli":  14,
                              "Arsenal":  4,
                              "Paris Saint-Germain":  8,
                              "Slovan Bratislava":  19,
@@ -282,6 +282,7 @@
                           "2026-12-08|LP|Aston Villa|Paris Saint-Germain|1-1",
                           "2026-12-08|LP|Barcelona|Manchester City|2-1",
                           "2026-12-08|LP|Bayern Munich|Slavia Praha|3-5",
-                          "2026-12-08|LP|Manchester United|Leipzig|1-1"
+                          "2026-12-08|LP|Manchester United|Leipzig|1-1",
+                          "2026-12-08|LP|Napoli|Club Brugge|2-1"
                       ]
 }
