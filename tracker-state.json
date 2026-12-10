@@ -54,8 +54,8 @@
                                       "Rory":  7
                                   },
                      "yellowCards":  {
-                                         "Jack":  98,
-                                         "Thomas":  80,
+                                         "Jack":  102,
+                                         "Thomas":  83,
                                          "Mark":  102,
                                          "Rory":  99
                                      },
@@ -70,7 +70,7 @@
                          "AEK Athens":  4,
                          "Aston Villa":  10,
                          "Borussia Dortmund":  10,
-                         "Real Betis":  12,
+                         "Real Betis":  13,
                          "Manchester City":  10,
                          "Real Madrid":  15,
                          "Barcelona":  15,
@@ -81,7 +81,7 @@
                          "Sporting CP":  11,
                          "PSV":  4,
                          "Shakhtar":  4,
-                         "Como":  12,
+                         "Como":  13,
                          "Manchester United":  8,
                          "Lens":  3,
                          "Fenerbahce":  8,
@@ -284,6 +284,7 @@
                           "2026-12-08|LP|Bayern Munich|Slavia Praha|3-5",
                           "2026-12-08|LP|Manchester United|Leipzig|1-1",
                           "2026-12-08|LP|Napoli|Club Brugge|2-1",
-                          "2026-12-08|LP|Roma|Sporting CP|0-0"
+                          "2026-12-08|LP|Roma|Sporting CP|0-0",
+                          "2026-12-09|LP|Real Betis|Como|0-0"
                       ]
 }
