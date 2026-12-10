@@ -1,7 +1,7 @@
 ﻿{
     "balancesGBP":  {
-                        "Jack":  0,
-                        "Thomas":  35,
+                        "Jack":  -5,
+                        "Thomas":  40,
                         "Mark":  10,
                         "Rory":  -45
                     },
@@ -37,12 +37,12 @@
                                            },
                      "goals":  {
                                    "Jack":  96,
-                                   "Thomas":  113,
+                                   "Thomas":  114,
                                    "Mark":  99,
                                    "Rory":  90
                                },
                      "goalsConceded":  {
-                                           "Jack":  91,
+                                           "Jack":  92,
                                            "Thomas":  97,
                                            "Mark":  101,
                                            "Rory":  109
@@ -54,8 +54,8 @@
                                       "Rory":  7
                                   },
                      "yellowCards":  {
-                                         "Jack":  111,
-                                         "Thomas":  90,
+                                         "Jack":  113,
+                                         "Thomas":  93,
                                          "Mark":  111,
                                          "Rory":  106
                                      },
@@ -100,7 +100,7 @@
                          "Galatasaray":  10,
                          "Inter":  9,
                          "LASK":  7,
-                         "Lille":  4,
+                         "Lille":  7,
                          "Porto":  9
                      },
     "teamGoalsFor":  {
@@ -110,7 +110,7 @@
                          "Aston Villa":  13,
                          "Borussia Dortmund":  10,
                          "Villarreal":  13,
-                         "Lille":  6,
+                         "Lille":  7,
                          "Real Betis":  10,
                          "Porto":  9,
                          "Manchester City":  15,
@@ -156,7 +156,7 @@
                              "Inter":  8,
                              "Barcelona":  8,
                              "Feyenoord":  15,
-                             "Stuttgart":  6,
+                             "Stuttgart":  7,
                              "Viking":  14,
                              "Liverpool":  12,
                              "Atletico de Madrid":  6,
@@ -292,6 +292,7 @@
                           "2026-12-09|LP|LASK|Fenerbahce|2-2",
                           "2026-12-09|LP|Lens|Bodo/Glimt|4-0",
                           "2026-12-09|LP|Liverpool|Porto|1-2",
-                          "2026-12-09|LP|PSV|Atletico de Madrid|1-1"
+                          "2026-12-09|LP|PSV|Atletico de Madrid|1-1",
+                          "2026-12-09|LP|Stuttgart|Lille|0-1"
                       ]
 }
