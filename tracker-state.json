@@ -36,16 +36,16 @@
                                                                          }
                                            },
                      "goals":  {
-                                   "Jack":  95,
+                                   "Jack":  96,
                                    "Thomas":  113,
                                    "Mark":  99,
-                                   "Rory":  89
+                                   "Rory":  90
                                },
                      "goalsConceded":  {
-                                           "Jack":  90,
+                                           "Jack":  91,
                                            "Thomas":  97,
                                            "Mark":  101,
-                                           "Rory":  108
+                                           "Rory":  109
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -54,10 +54,10 @@
                                       "Rory":  7
                                   },
                      "yellowCards":  {
-                                         "Jack":  108,
+                                         "Jack":  111,
                                          "Thomas":  90,
                                          "Mark":  111,
-                                         "Rory":  102
+                                         "Rory":  106
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -79,7 +79,7 @@
                          "Arsenal":  11,
                          "Paris Saint-Germain":  14,
                          "Sporting CP":  11,
-                         "PSV":  4,
+                         "PSV":  5,
                          "Shakhtar":  7,
                          "Como":  13,
                          "Manchester United":  8,
@@ -88,7 +88,7 @@
                          "Roma":  6,
                          "Bayern Munich":  8,
                          "Sabah":  3,
-                         "Atletico de Madrid":  7,
+                         "Atletico de Madrid":  8,
                          "Club Brugge":  9,
                          "Leipzig":  7,
                          "Viking":  7,
@@ -121,14 +121,14 @@
                          "Stuttgart":  7,
                          "Viking":  12,
                          "Liverpool":  18,
-                         "Atletico de Madrid":  6,
+                         "Atletico de Madrid":  7,
                          "Napoli":  10,
                          "Arsenal":  11,
                          "Paris Saint-Germain":  23,
                          "Slovan Bratislava":  1,
                          "Sporting CP":  10,
                          "Galatasaray":  12,
-                         "PSV":  4,
+                         "PSV":  5,
                          "Shakhtar":  7,
                          "Como":  20,
                          "Leipzig":  9,
@@ -159,14 +159,14 @@
                              "Stuttgart":  6,
                              "Viking":  14,
                              "Liverpool":  12,
-                             "Atletico de Madrid":  5,
+                             "Atletico de Madrid":  6,
                              "Napoli":  14,
                              "Arsenal":  8,
                              "Paris Saint-Germain":  8,
                              "Slovan Bratislava":  22,
                              "Sporting CP":  6,
                              "Galatasaray":  12,
-                             "PSV":  9,
+                             "PSV":  10,
                              "Shakhtar":  5,
                              "Como":  6,
                              "Leipzig":  13,
@@ -291,6 +291,7 @@
                           "2026-12-09|LP|Borussia Dortmund|Inter|2-1",
                           "2026-12-09|LP|LASK|Fenerbahce|2-2",
                           "2026-12-09|LP|Lens|Bodo/Glimt|4-0",
-                          "2026-12-09|LP|Liverpool|Porto|1-2"
+                          "2026-12-09|LP|Liverpool|Porto|1-2",
+                          "2026-12-09|LP|PSV|Atletico de Madrid|1-1"
                       ]
 }
