@@ -1,8 +1,8 @@
 ﻿{
     "balancesGBP":  {
                         "Jack":  0,
-                        "Thomas":  35,
-                        "Mark":  10,
+                        "Thomas":  40,
+                        "Mark":  5,
                         "Rory":  -45
                     },
     "sideBets":  {
@@ -37,14 +37,14 @@
                                            },
                      "goals":  {
                                    "Jack":  95,
-                                   "Thomas":  108,
+                                   "Thomas":  112,
                                    "Mark":  97,
                                    "Rory":  89
                                },
                      "goalsConceded":  {
                                            "Jack":  90,
                                            "Thomas":  95,
-                                           "Mark":  96,
+                                           "Mark":  100,
                                            "Rory":  108
                                        },
                      "redCards":  {
@@ -56,7 +56,7 @@
                      "yellowCards":  {
                                          "Jack":  108,
                                          "Thomas":  87,
-                                         "Mark":  105,
+                                         "Mark":  106,
                                          "Rory":  102
                                      },
                      "last16":  {
@@ -83,7 +83,7 @@
                          "Shakhtar":  7,
                          "Como":  13,
                          "Manchester United":  8,
-                         "Lens":  3,
+                         "Lens":  6,
                          "Fenerbahce":  9,
                          "Roma":  6,
                          "Bayern Munich":  8,
@@ -135,7 +135,7 @@
                          "Manchester United":  11,
                          "Sabah":  7,
                          "Slavia Praha":  10,
-                         "Lens":  5,
+                         "Lens":  9,
                          "Fenerbahce":  9,
                          "Roma":  12,
                          "Bayern Munich":  16,
@@ -177,7 +177,7 @@
                              "Fenerbahce":  13,
                              "Roma":  10,
                              "Bayern Munich":  12,
-                             "Bodo/Glimt":  9
+                             "Bodo/Glimt":  13
                          },
     "last16Teams":  [
 
@@ -289,6 +289,7 @@
                           "2026-12-09|LP|Slovan Bratislava|Shakhtar|0-3",
                           "2026-12-09|LP|Arsenal|Real Madrid|2-4",
                           "2026-12-09|LP|Borussia Dortmund|Inter|2-1",
-                          "2026-12-09|LP|LASK|Fenerbahce|2-2"
+                          "2026-12-09|LP|LASK|Fenerbahce|2-2",
+                          "2026-12-09|LP|Lens|Bodo/Glimt|4-0"
                       ]
 }
