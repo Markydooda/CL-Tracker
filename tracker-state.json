@@ -1,9 +1,9 @@
 ﻿{
     "balancesGBP":  {
                         "Jack":  0,
-                        "Thomas":  30,
+                        "Thomas":  35,
                         "Mark":  10,
-                        "Rory":  -40
+                        "Rory":  -45
                     },
     "sideBets":  {
                      "pots":  {
@@ -37,15 +37,15 @@
                                            },
                      "goals":  {
                                    "Jack":  91,
-                                   "Thomas":  106,
+                                   "Thomas":  108,
                                    "Mark":  97,
-                                   "Rory":  88
+                                   "Rory":  89
                                },
                      "goalsConceded":  {
                                            "Jack":  86,
-                                           "Thomas":  94,
+                                           "Thomas":  95,
                                            "Mark":  96,
-                                           "Rory":  106
+                                           "Rory":  108
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -55,9 +55,9 @@
                                   },
                      "yellowCards":  {
                                          "Jack":  102,
-                                         "Thomas":  86,
+                                         "Thomas":  87,
                                          "Mark":  105,
-                                         "Rory":  99
+                                         "Rory":  102
                                      },
                      "last16":  {
                                     "Jack":  0,
@@ -69,7 +69,7 @@
     "leaguePoints":  {
                          "AEK Athens":  4,
                          "Aston Villa":  10,
-                         "Borussia Dortmund":  10,
+                         "Borussia Dortmund":  13,
                          "Real Betis":  13,
                          "Manchester City":  10,
                          "Real Madrid":  18,
@@ -108,14 +108,14 @@
                          "LASK":  10,
                          "Club Brugge":  12,
                          "Aston Villa":  13,
-                         "Borussia Dortmund":  8,
+                         "Borussia Dortmund":  10,
                          "Villarreal":  13,
                          "Lille":  6,
                          "Real Betis":  10,
                          "Porto":  7,
                          "Manchester City":  15,
                          "Real Madrid":  22,
-                         "Inter":  10,
+                         "Inter":  11,
                          "Barcelona":  20,
                          "Feyenoord":  6,
                          "Stuttgart":  7,
@@ -146,14 +146,14 @@
                              "LASK":  10,
                              "Club Brugge":  12,
                              "Aston Villa":  8,
-                             "Borussia Dortmund":  6,
+                             "Borussia Dortmund":  7,
                              "Villarreal":  16,
                              "Lille":  11,
                              "Real Betis":  6,
                              "Porto":  7,
                              "Manchester City":  11,
                              "Real Madrid":  10,
-                             "Inter":  6,
+                             "Inter":  8,
                              "Barcelona":  8,
                              "Feyenoord":  15,
                              "Stuttgart":  6,
@@ -287,6 +287,7 @@
                           "2026-12-08|LP|Roma|Sporting CP|0-0",
                           "2026-12-09|LP|Real Betis|Como|0-0",
                           "2026-12-09|LP|Slovan Bratislava|Shakhtar|0-3",
-                          "2026-12-09|LP|Arsenal|Real Madrid|2-4"
+                          "2026-12-09|LP|Arsenal|Real Madrid|2-4",
+                          "2026-12-09|LP|Borussia Dortmund|Inter|2-1"
                       ]
 }
