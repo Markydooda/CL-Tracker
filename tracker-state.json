@@ -36,13 +36,13 @@
                                                                          }
                                            },
                      "goals":  {
-                                   "Jack":  91,
+                                   "Jack":  95,
                                    "Thomas":  108,
                                    "Mark":  97,
                                    "Rory":  89
                                },
                      "goalsConceded":  {
-                                           "Jack":  86,
+                                           "Jack":  90,
                                            "Thomas":  95,
                                            "Mark":  96,
                                            "Rory":  108
@@ -54,7 +54,7 @@
                                       "Rory":  7
                                   },
                      "yellowCards":  {
-                                         "Jack":  102,
+                                         "Jack":  108,
                                          "Thomas":  87,
                                          "Mark":  105,
                                          "Rory":  102
@@ -84,7 +84,7 @@
                          "Como":  13,
                          "Manchester United":  8,
                          "Lens":  3,
-                         "Fenerbahce":  8,
+                         "Fenerbahce":  9,
                          "Roma":  6,
                          "Bayern Munich":  8,
                          "Sabah":  3,
@@ -99,13 +99,13 @@
                          "Napoli":  7,
                          "Galatasaray":  10,
                          "Inter":  9,
-                         "LASK":  6,
+                         "LASK":  7,
                          "Lille":  4,
                          "Porto":  6
                      },
     "teamGoalsFor":  {
                          "AEK Athens":  8,
-                         "LASK":  10,
+                         "LASK":  12,
                          "Club Brugge":  12,
                          "Aston Villa":  13,
                          "Borussia Dortmund":  10,
@@ -136,14 +136,14 @@
                          "Sabah":  7,
                          "Slavia Praha":  10,
                          "Lens":  5,
-                         "Fenerbahce":  7,
+                         "Fenerbahce":  9,
                          "Roma":  12,
                          "Bayern Munich":  16,
                          "Bodo/Glimt":  5
                      },
     "teamGoalsAgainst":  {
                              "AEK Athens":  15,
-                             "LASK":  10,
+                             "LASK":  12,
                              "Club Brugge":  12,
                              "Aston Villa":  8,
                              "Borussia Dortmund":  7,
@@ -174,7 +174,7 @@
                              "Sabah":  18,
                              "Slavia Praha":  13,
                              "Lens":  19,
-                             "Fenerbahce":  11,
+                             "Fenerbahce":  13,
                              "Roma":  10,
                              "Bayern Munich":  12,
                              "Bodo/Glimt":  9
@@ -288,6 +288,7 @@
                           "2026-12-09|LP|Real Betis|Como|0-0",
                           "2026-12-09|LP|Slovan Bratislava|Shakhtar|0-3",
                           "2026-12-09|LP|Arsenal|Real Madrid|2-4",
-                          "2026-12-09|LP|Borussia Dortmund|Inter|2-1"
+                          "2026-12-09|LP|Borussia Dortmund|Inter|2-1",
+                          "2026-12-09|LP|LASK|Fenerbahce|2-2"
                       ]
 }
