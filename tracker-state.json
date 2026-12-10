@@ -1,9 +1,9 @@
 ﻿{
     "balancesGBP":  {
                         "Jack":  0,
-                        "Thomas":  20,
+                        "Thomas":  25,
                         "Mark":  15,
-                        "Rory":  -35
+                        "Rory":  -40
                     },
     "sideBets":  {
                      "pots":  {
@@ -37,7 +37,7 @@
                                            },
                      "goals":  {
                                    "Jack":  91,
-                                   "Thomas":  99,
+                                   "Thomas":  102,
                                    "Mark":  95,
                                    "Rory":  88
                                },
@@ -45,7 +45,7 @@
                                            "Jack":  86,
                                            "Thomas":  92,
                                            "Mark":  92,
-                                           "Rory":  103
+                                           "Rory":  106
                                        },
                      "redCards":  {
                                       "Jack":  5,
@@ -55,7 +55,7 @@
                                   },
                      "yellowCards":  {
                                          "Jack":  102,
-                                         "Thomas":  83,
+                                         "Thomas":  84,
                                          "Mark":  102,
                                          "Rory":  99
                                      },
@@ -80,7 +80,7 @@
                          "Paris Saint-Germain":  14,
                          "Sporting CP":  11,
                          "PSV":  4,
-                         "Shakhtar":  4,
+                         "Shakhtar":  7,
                          "Como":  13,
                          "Manchester United":  8,
                          "Lens":  3,
@@ -129,7 +129,7 @@
                          "Sporting CP":  10,
                          "Galatasaray":  12,
                          "PSV":  4,
-                         "Shakhtar":  4,
+                         "Shakhtar":  7,
                          "Como":  20,
                          "Leipzig":  9,
                          "Manchester United":  11,
@@ -163,7 +163,7 @@
                              "Napoli":  14,
                              "Arsenal":  4,
                              "Paris Saint-Germain":  8,
-                             "Slovan Bratislava":  19,
+                             "Slovan Bratislava":  22,
                              "Sporting CP":  6,
                              "Galatasaray":  12,
                              "PSV":  9,
@@ -285,6 +285,7 @@
                           "2026-12-08|LP|Manchester United|Leipzig|1-1",
                           "2026-12-08|LP|Napoli|Club Brugge|2-1",
                           "2026-12-08|LP|Roma|Sporting CP|0-0",
-                          "2026-12-09|LP|Real Betis|Como|0-0"
+                          "2026-12-09|LP|Real Betis|Como|0-0",
+                          "2026-12-09|LP|Slovan Bratislava|Shakhtar|0-3"
                       ]
 }
